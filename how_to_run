@@ -1,0 +1,10 @@
+(create and activate venv first)
+
+pip install flask
+pip install reportlab
+pip install pdfkit
+
+python manage.py makemigrations main
+python manage.py migrate
+
+python manage.py runserver
